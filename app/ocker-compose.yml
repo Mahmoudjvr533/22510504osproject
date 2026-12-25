@@ -1,0 +1,20 @@
+services:
+  # الحاوية الأولى: الموقع الرئيسي (22510504osproject)
+  main-app:
+    build: .
+    container_name: 22510504osproject
+    restart: always
+    ports:
+      - "3001:3000"
+    environment:
+      - NEXT_PUBLIC_APP_ENV=Production (الرئيسي)
+
+  # الحاوية الثانية: موقع الفحص (22510504osprotest)
+  test-app:
+    build: .
+    container_name: 22510504osprotest
+    restart: always
+    ports:
+      - "3002:3000"
+    environment:
+      - NEXT_PUBLIC_APP_ENV=Test Environment (نسخة الفحص)
