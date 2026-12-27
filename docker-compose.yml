@@ -8,7 +8,7 @@ services:
 
   test-app:
     build: .
-    container_name: 22510504osprotest
+    container_name: 22510504osproject
     restart: unless-stopped
     ports:
       - "127.0.0.1:3004:3000"
